@@ -1,12 +1,12 @@
-FROM java:8-jre
+FROM eclipse-temurin:8-jre
 
-MAINTAINER Mark Goodrich
+LABEL maintainer="Mark Goodrich"
 
 # Set required environment vars
 ENV PDI_RELEASE=6.1 \
     PDI_VERSION=6.1.0.1-196 \
     CARTE_PORT=8181 \
-    PENTAHO_JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64 \
+    PENTAHO_JAVA_HOME=/opt/java/openjdk \
     PENTAHO_HOME=/opt/pentaho \
     HOME=/home/reporting \
     MYSQL_CONNECTOR_VERSION=5.1.28

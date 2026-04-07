@@ -67,6 +67,8 @@ RUNNING VIA PETL
 
 RUNNING VIA DOCKER
 
+The Docker image uses `eclipse-temurin:8-jre` as its base image, providing the Eclipse Adoptium Java 8 LTS runtime.
+
 Usage:
 
 * Make sure docker is installed and running on the target machine:
